@@ -557,4 +557,21 @@
         });
     });
 
+    // ==========================================
+    // CHATBOT WIDGET TOGGLE
+    // ==========================================
+    const chatbotToggle = document.getElementById('chatbot-toggle');
+    const chatbotContainer = document.getElementById('chatbot-container');
+    const chatbotClose = document.getElementById('chatbot-close');
+
+    if (chatbotToggle && chatbotContainer && chatbotClose) {
+        chatbotToggle.addEventListener('click', () => {
+            chatbotContainer.classList.toggle('open');
+        });
+
+        chatbotClose.addEventListener('click', () => {
+            chatbotContainer.classList.remove('open');
+        });
+    }
+
 })();
